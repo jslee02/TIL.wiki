@@ -25,7 +25,7 @@ void resize(NoChange, int cols);
   * `reserve()` + `emplace_back()`
   
 * **A: `reserve()` + `emplace_back()`**
- * Rationale: [SO](http://stackoverflow.com/a/32200517/3122234)
+  * Rationale: [SO](http://stackoverflow.com/a/32200517/3122234)
 
 --
 
