@@ -1,5 +1,3 @@
-# C++ Programming Tips
-
 ## API Design
 
 ### Class constructor
